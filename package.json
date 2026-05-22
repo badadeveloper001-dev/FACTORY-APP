@@ -1,0 +1,20 @@
+{
+  "name": "marketplace-logistics-duplicate",
+  "version": "1.0.0",
+  "description": "Bakery Operations Control System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "check:persistence": "node scripts/check-persistence.js",
+    "duplicate:client": "bash scripts/duplicate-project.sh"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^8.0.7",
+    "pg": "^8.20.0"
+  }
+}
